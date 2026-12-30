@@ -1,0 +1,6 @@
+file,invoice_number,invoice_date,vendor_name,po_number,bank_account,subtotal,tax,total,expected_issues
+01_sharma_clean.pdf,SOS/2026/131,2026-11-21,Sharma Office Supplies,PO-1001,50100234567891,15400,2772.0,18172.0,clean
+02_bluepeak_short_delivery.pdf,BP-7802,2026-11-25,Bluepeak Electronics Pvt Ltd,PO-1002,912010045678123,72000,12960.0,84960.0,qty_above_received
+03_greenleaf_price_and_bank.pdf,GLP-2290,2026-11-28,GreenLeaf Packaging,PO-1003,77889900112,12900,2322.0,15222.0,price_above_po;bank_changed
+04_sharma_duplicate.pdf,SOS/2026/118,2026-11-02,Sharma Office Supplies,PO-1001,50100234567891,7800,1404.0,9204.0,duplicate
+05_bluepeak_wrong_total.pdf,BP-7815,2026-12-01,Bluepeak Electronics Pvt Ltd,PO-1002,912010045678123,5800,1044.0,6944,total

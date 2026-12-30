@@ -1,0 +1,7 @@
+po_number,vendor_id,sku,description,quantity,unit_price
+PO-1001,V001,A4-500,A4 copier paper (500 sheets),50,260
+PO-1001,V001,PEN-BL-10,Blue ball pens (box of 10),20,120
+PO-1002,V002,MON-24,24 inch LED monitor,5,11500
+PO-1002,V002,KB-WL,Wireless keyboard,10,1450
+PO-1003,V003,BOX-M,Corrugated box - medium,400,18
+PO-1003,V003,TAPE-48,Packing tape 48mm,100,45
